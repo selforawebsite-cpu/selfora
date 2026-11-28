@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "radiant-glow-face-wash",
+    "name": "Radiant Glow Face Wash",
+    "category": "skincare",
+    "price": 399,
+    "mrp": 499,
+    "size": "100 ml",
+    "description": "A gentle everyday cleanser for a fresh, comfortable finish.",
+    "usage": "Massage onto damp skin, then rinse.",
+    "stock": 25,
+    "image": "/images/products/radiant-glow-face-wash.png"
+  },
+  {
+    "slug": "glow-renew-face-serum",
+    "name": "Glow Renew Face Serum",
+    "category": "skincare",
+    "price": 799,
+    "mrp": 999,
+    "size": "30 ml",
+    "description": "A lightweight serum with a soft, dewy finish.",
+    "usage": "Pat a few drops onto clean skin.",
+    "stock": 25,
+    "image": "/images/products/glow-renew-face-serum.png"
+  },
+  {
+    "slug": "skin-renew-day-cream",
+    "name": "Skin Renew Day Cream",
+    "category": "skincare",
+    "price": 699,
+    "mrp": 899,
+    "size": "50 g",
+    "description": "A silky daily moisturizer with a smooth finish.",
+    "usage": "Apply in the morning after cleansing.",
+    "stock": 25,
+    "image": "/images/products/skin-renew-day-cream.png"
+  },
+  {
+    "slug": "brightening-night-cream",
+    "name": "Brightening Night Cream",
+    "category": "skincare",
+    "price": 749,
+    "mrp": 949,
+    "size": "50 g",
+    "description": "A rich moisturizer for an evening skin care ritual.",
+    "usage": "Smooth over clean skin in the evening.",
+    "stock": 25,
+    "image": "/images/products/brightening-night-cream.png"
+  },
+  {
+    "slug": "nourishing-shampoo",
+    "name": "Nourishing Shampoo",
+    "category": "haircare",
+    "price": 599,
+    "mrp": 799,
+    "size": "250 ml",
+    "description": "A gentle lather for an everyday wash ritual.",
+    "usage": "Work into wet hair and rinse thoroughly.",
+    "stock": 25,
+    "image": "/images/products/nourishing-shampoo.png"
+  }
+]

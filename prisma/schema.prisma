@@ -1,0 +1,95 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+enum Role {
+  CUSTOMER
+  ADMIN
+}
+model User {
+  id String @id @default(uuid())
+  email String @unique
+  name String
+  password String
+  role Role @default(CUSTOMER)
+  resetHash String?
+  resetUntil DateTime?
+  addresses Address[]
+}
+model Address {
+  id String @id @default(uuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  data Json
+}
+model Product {
+  slug String @id
+  name String
+  category String
+  price Int
+  mrp Int
+  size String
+  description String
+  usage String
+  stock Int
+  image String
+}
+model Order {
+  id String @id @default(uuid())
+  email String
+  data Json
+  status String @default("Placed")
+  paymentId String? @unique
+  createdAt DateTime @default(now())
+  @@index([email])
+}
+model Appointment {
+  id String @id @default(uuid())
+  email String
+  data Json
+  slotKey String? @unique
+  status String @default("Confirmed")
+  createdAt DateTime @default(now())
+  @@index([email])
+}
+model NewsletterSubscriber {
+  email String @id
+  createdAt DateTime @default(now())
+}
+model ContactMessage {
+  id String @id @default(uuid())
+  email String
+  data Json
+  createdAt DateTime @default(now())
+}
+model Payment {
+  id String @id
+  email String
+  amount Int
+  data Json
+  createdAt DateTime @default(now())
+}
+model WebsiteSetting {
+  key String @id
+  data Json
+}
+model RateLimit {
+  key String @id
+  count Int
+  expiresAt DateTime
+}
+
+model Review {
+  id String @id @default(uuid())
+  userId String
+  productSlug String
+  rating Int
+  body String
+  approved Boolean @default(false)
+  createdAt DateTime @default(now())
+  @@unique([userId, productSlug])
+  @@index([productSlug, approved])
+}
